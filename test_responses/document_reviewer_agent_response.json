@@ -1,0 +1,35 @@
+{
+  "agent_name": "Document Reviewer Agent",
+  "agent_id": "698acede6156025eba0d8377",
+  "test_input": "Hello, I'd like to review a video transcript. Can you help me analyze meeting notes and identify key takeaways from discussions?",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "A detailed analysis will be conducted on the video transcript focusing on key takeaways from the discussions.",
+      "data": {
+        "analysis_type": "key_themes",
+        "content": "Please upload the video transcript for analysis. I will review it to identify key themes and takeaways from the meeting notes.",
+        "key_points": [],
+        "references": [],
+        "confidence": "high"
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Document Reviewer Agent",
+      "timestamp": "ISO"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.analysis_type": "string",
+    "result.data.content": "string",
+    "result.data.key_points": "array",
+    "result.data.references": "array",
+    "result.data.confidence": "string",
+    "result.items": "array"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T00:00:00.000Z"
+}

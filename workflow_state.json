@@ -1,0 +1,25 @@
+{
+  "agents": [
+    {
+      "agent_id": "698acede6156025eba0d8377",
+      "name": "Document Reviewer Agent",
+      "description": "An intelligent document reviewer that maintains conversation context based on video transcripts. It can analyze, summarize, and answer questions about video transcript content uploaded to its knowledge base.",
+      "model": "openai/gpt-4o",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "has_knowledge_base": true,
+      "rag_id": "698acecf2292c459a0d1faa8",
+      "rag_name": "videotranscriptskb659a"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698acecf2292c459a0d1faa8",
+      "rag_name": "videotranscriptskb659a",
+      "name": "Video Transcripts KB",
+      "description": "Knowledge base for storing and retrieving video transcript content for document review and analysis"
+    }
+  ],
+  "schedules": []
+}

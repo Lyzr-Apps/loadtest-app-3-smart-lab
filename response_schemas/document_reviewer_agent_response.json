@@ -1,0 +1,83 @@
+{
+  "agent_name": "Document Reviewer Agent",
+  "agent_id": "698acede6156025eba0d8377",
+  "agent_purpose": "Document reviewer that analyzes video transcripts and maintains conversation context. Has a knowledge base for storing video transcript content.",
+  "description": "Response schema for Document Reviewer Agent. Returns a summary string, a data object containing analysis_type, content, key_points array, references array, and confidence level, plus a top-level items array.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "analysis_type": "string",
+        "content": "string",
+        "key_points": [
+          "string"
+        ],
+        "references": [
+          "string"
+        ],
+        "confidence": "string"
+      },
+      "items": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "This is a sample response demonstrating the output structure for a video transcript analysis.",
+      "data": {
+        "analysis_type": "summary",
+        "content": "This is where the detailed analysis or answer content would be placed.",
+        "key_points": [
+          "Key point 1",
+          "Key point 2",
+          "Key point 3"
+        ],
+        "references": [
+          "Transcript section 1",
+          "Transcript section 2"
+        ],
+        "confidence": "high"
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Document Reviewer Agent",
+      "timestamp": "2023-10-10T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T06:24:38.453624",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "This is a sample response demonstrating the output structure for a video transcript analysis.",
+      "data": {
+        "analysis_type": "summary",
+        "content": "This is where the detailed analysis or answer content would be placed.",
+        "key_points": [
+          "Key point 1",
+          "Key point 2",
+          "Key point 3"
+        ],
+        "references": [
+          "Transcript section 1",
+          "Transcript section 2"
+        ],
+        "confidence": "high"
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Document Reviewer Agent",
+      "timestamp": "2023-10-10T10:00:00Z"
+    }
+  }
+}

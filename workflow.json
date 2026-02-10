@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query / Video Transcript",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "document_reviewer_agent",
+      "type": "Agent",
+      "label": "Document Reviewer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Review Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "document_reviewer_agent"
+    },
+    {
+      "source": "document_reviewer_agent",
+      "target": "output_node"
+    }
+  ]
+}
